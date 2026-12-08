@@ -300,8 +300,8 @@ footer .n{color:#e2e8f0;margin-top:12px}
   <h2 id="bt">12월 직무 설명회</h2>
   <p>듣고, 묻고, 스스로 판단하는 자리입니다. 참석했다고 바로 지원해야 하는 것이 아닙니다. 설명회는 매달 여러 번 열립니다.</p>
   <dl id="bd">
-   <div><dt>일시</dt><dd>2026년 12월 8일(화) 오전 10시 30분 ~ 11시 30분</dd></div>
-   <div><dt>장소</dt><dd>서울FP센터 세미나실 (종로구 종로33 그랑서울 타워2 14층)</dd></div>
+   <div><dt>일시</dt><dd>2026년 12월 29일(화) 오전 11시 30분 ~ 오후 12시 30분</dd></div>
+   <div><dt>장소</dt><dd>일품진진수라 광화문점 (서울시 종로구 종로5길 7, 타워8빌딩 지하 2층)</dd></div>
    <div><dt>내용</dt><dd>GFC 직무 소개, 이후 중식</dd></div>
   </dl>
   <a href="#apply" class="b1">직무 설명회 신청</a>
@@ -357,7 +357,7 @@ footer .n{color:#e2e8f0;margin-top:12px}
   <label>이름</label><input name="name" maxlength="30" placeholder="홍길동" required>
   <label>연락처</label><input name="phone" type="tel" maxlength="30" placeholder="010-0000-0000" required>
   <label>사는 지역</label><input name="region" maxlength="60" placeholder="예: 부산 해운대구"><input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-  <label>신청 내용</label><select name="kind"><option>GFC 직무상담</option><option id="bo">12월 8일 직무 설명회 참석</option><option>둘 다</option></select>
+  <label>신청 내용</label><select name="kind"><option>GFC 직무상담</option><option id="bo">12월 29일 직무 설명회 참석</option><option>둘 다</option></select>
   <label class="ag"><input type="checkbox" name="agree" required> 상담 연락을 위한 개인정보(이름, 연락처, 지역) 수집·이용에 동의합니다. <a href="privacy.html" style="text-decoration:underline">처리방침 보기</a></label>
   <button id="ab">신청하기</button>
   <p id="am" role="status" style="margin:12px 0 0;font-size:14px;line-height:1.6;display:none"></p>
@@ -385,9 +385,9 @@ return false}
 </div></footer>
 
 <a class="kk" href="https://pf.kakao.com/_DjkeX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
-<div class="pop" id="pop"><div class="bx"><img src="img/poster.jpg" alt="12월 8일 직무설명회"><div class="r"><button class="x" onclick="pop.remove()">닫기</button><a class="g" href="#briefing" onclick="pop.remove()">설명회 신청</a></div></div></div>
+<div class="pop" id="pop"><div class="bx"><img src="img/poster.jpg" alt="12월 29일 직무설명회"><div class="r"><button class="x" onclick="pop.remove()">닫기</button><a class="g" href="#briefing" onclick="pop.remove()">설명회 신청</a></div></div></div>
 <script>const nav=document.getElementById('nav'),pop=document.getElementById('pop');nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('on'));if(location.search.includes('nopop'))pop.remove();
 /* 설명회 일정: 아래 날짜가 지나면 팝업과 날짜를 자동으로 내리고 '일정 문의' 안내로 바꾼다. 새 일정은 이 날짜와 본문 세 곳(bt, bd, bo)과 포스터만 바꾸면 된다. */
-if(Date.now()>new Date('2026-12-08T11:30:00+09:00')){document.getElementById('pop')&&document.getElementById('pop').remove();document.getElementById('bt').textContent='직무 설명회';document.getElementById('bd').innerHTML='<div><dt>일정</dt><dd>매달 여러 번 열립니다. 다음 일정은 신청하시면 안내해 드립니다.</dd></div>';document.getElementById('bo').textContent='다음 직무 설명회 참석';document.querySelector('.br img').style.display='none';document.querySelector('.br').style.gridTemplateColumns='1fr';}</script>
+if(Date.now()>new Date('2026-12-29T12:30:00+09:00')){document.getElementById('pop')&&document.getElementById('pop').remove();document.getElementById('bt').textContent='직무 설명회';document.getElementById('bd').innerHTML='<div><dt>일정</dt><dd>매달 여러 번 열립니다. 다음 일정은 신청하시면 안내해 드립니다.</dd></div>';document.getElementById('bo').textContent='다음 직무 설명회 참석';document.querySelector('.br img').style.display='none';document.querySelector('.br').style.gridTemplateColumns='1fr';}</script>
 </body>
 </html>
