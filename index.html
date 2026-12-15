@@ -400,7 +400,7 @@ return false}
 
 <a class="kk" href="https://pf.kakao.com/_DjkeX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
 <div class="mbar" role="navigation" aria-label="빠른 상담"><a class="t" href="tel:01055242258">전화상담</a><a class="k" href="https://pf.kakao.com/_DjkeX/chat" target="_blank" rel="noopener">카톡상담</a><a class="a" href="#apply">상담 신청</a></div>
-<div class="pop" id="pop"><div class="bx"><img src="img/poster.jpg" alt="12월 29일 직무설명회"><a class="rg2" href="#region" onclick="pop.remove()">전국 어디서나 상담·지원 가능 · 가까운 지점 확인하기 →</a><div class="r"><button class="x" onclick="pop.remove()">닫기</button><a class="g" href="#briefing" onclick="pop.remove()">설명회 신청</a></div><button class="hd" onclick="gfcHide()">오늘 하루 보지 않기</button></div></div>
+<div class="pop" id="pop"><div class="bx"><img src="img/poster.jpg" alt="12월 29일 직무설명회"><a class="rg2" href="#region" onclick="pop.remove()">전국 어디서나 상담 가능 · 가까운 지점 보기 →</a><div class="r"><button class="x" onclick="pop.remove()">닫기</button><a class="g" href="#briefing" onclick="pop.remove()">설명회 신청</a></div><button class="hd" onclick="gfcHide()">오늘 하루 보지 않기</button></div></div>
 <script>const nav=document.getElementById('nav'),pop=document.getElementById('pop');nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('on'));if(location.search.includes('nopop'))pop.remove();
 function gfcDay(){return new Date(Date.now()+9*3600e3).toISOString().slice(0,10)}function gfcHide(){try{localStorage.setItem('gfcPopHide',gfcDay())}catch(e){}pop.remove()}try{if(localStorage.getItem('gfcPopHide')===gfcDay())pop.remove()}catch(e){}
 /* 설명회 일정: 아래 날짜가 지나면 팝업과 날짜를 자동으로 내리고 '일정 문의' 안내로 바꾼다. 새 일정은 이 날짜와 본문 세 곳(bt, bd, bo)과 포스터만 바꾸면 된다. */
